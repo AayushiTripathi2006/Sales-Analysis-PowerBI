@@ -1,0 +1,122 @@
+OrderID,ReturnDate,ReturnReason,Resolution
+O00002,2024-01-01,Wrong Item,Refunded
+O00010,2024-01-03,Quality Issue,Replacement
+O00026,2024-01-13,Quality Issue,Refunded
+O00035,2024-01-18,Quality Issue,Refunded
+O00055,2024-01-26,Quality Issue,Refunded
+O00061,2024-01-29,Wrong Item,Replacement
+O00077,2024-02-05,Wrong Item,Replacement
+O00084,2024-02-07,Wrong Item,Refunded
+O00107,2024-02-16,Quality Issue,Refunded
+O00130,2024-02-27,Customer Changed Mind,Refunded
+O00133,2024-02-29,Quality Issue,Replacement
+O00158,2024-03-11,Quality Issue,Refunded
+O00197,2024-03-24,Wrong Item,Replacement
+O00206,2024-03-27,Customer Changed Mind,Refunded
+O00211,2024-03-30,Wrong Item,Refunded
+O00225,2024-04-03,Wrong Item,Refunded
+O00244,2024-04-10,Damaged,Replacement
+O00245,2024-04-10,Wrong Item,Refunded
+O00251,2024-04-12,Quality Issue,Refunded
+O00260,2024-04-18,Damaged,Refunded
+O00267,2024-04-19,Damaged,Refunded
+O00276,2024-04-22,Customer Changed Mind,Replacement
+O00281,2024-04-23,Customer Changed Mind,Refunded
+O00286,2024-04-26,Wrong Item,Refunded
+O00305,2024-05-02,Wrong Item,Refunded
+O00321,2024-05-08,Quality Issue,Refunded
+O00340,2024-05-15,Customer Changed Mind,Refunded
+O00347,2024-05-16,Wrong Item,Refunded
+O00382,2024-05-29,Damaged,Refunded
+O00389,2024-05-31,Wrong Item,Refunded
+O00406,2024-06-06,Wrong Item,Refunded
+O00430,2024-06-19,Quality Issue,Replacement
+O00448,2024-06-26,Damaged,Refunded
+O00452,2024-06-27,Quality Issue,Refunded
+O00484,2024-07-11,Damaged,Refunded
+O00530,2024-07-30,Customer Changed Mind,Refunded
+O00538,2024-07-31,Quality Issue,Refunded
+O00544,2024-08-04,Damaged,Refunded
+O00548,2024-08-07,Customer Changed Mind,Refunded
+O00559,2024-08-09,Quality Issue,Refunded
+O00579,2024-08-19,Quality Issue,Refunded
+O00580,2024-08-20,Damaged,Refunded
+O00603,2024-08-26,Damaged,Refunded
+O00645,2024-09-10,Customer Changed Mind,Replacement
+O00649,2024-09-11,Wrong Item,Refunded
+O00669,2024-09-21,Quality Issue,Refunded
+O00675,2024-09-22,Customer Changed Mind,Refunded
+O00677,2024-09-23,Wrong Item,Refunded
+O00704,2024-10-03,Wrong Item,Refunded
+O00709,2024-10-06,Customer Changed Mind,Refunded
+O00774,2024-10-29,Damaged,Replacement
+O00792,2024-11-05,Wrong Item,Replacement
+O00836,2024-11-24,Customer Changed Mind,Replacement
+O00839,2024-11-25,Damaged,Refunded
+O00863,2024-12-02,Wrong Item,Refunded
+O00881,2024-12-08,Wrong Item,Replacement
+O00884,2024-12-08,Damaged,Replacement
+O00895,2024-12-12,Damaged,Refunded
+O00909,2024-12-17,Wrong Item,Replacement
+O00945,2025-01-03,Customer Changed Mind,Replacement
+O00964,2025-01-12,Damaged,Refunded
+O00969,2025-01-15,Quality Issue,Refunded
+O00980,2025-01-19,Wrong Item,Refunded
+O00999,2025-01-24,Customer Changed Mind,Refunded
+O01002,2025-01-25,Wrong Item,Refunded
+O01041,2025-02-12,Customer Changed Mind,Refunded
+O01053,2025-02-17,Wrong Item,Refunded
+O01054,2025-02-18,Customer Changed Mind,Replacement
+O01068,2025-02-23,Customer Changed Mind,Replacement
+O01081,2025-02-28,Wrong Item,Refunded
+O01127,2025-03-22,Quality Issue,Refunded
+O01151,2025-03-30,Damaged,Refunded
+O01166,2025-04-06,Wrong Item,Refunded
+O01195,2025-04-21,Wrong Item,Refunded
+O01219,2025-04-29,Customer Changed Mind,Refunded
+O01240,2025-05-10,Customer Changed Mind,Replacement
+O01241,2025-05-10,Customer Changed Mind,Refunded
+O01248,2025-05-14,Customer Changed Mind,Refunded
+O01250,2025-05-15,Customer Changed Mind,Refunded
+O01262,2025-05-26,Customer Changed Mind,Replacement
+O01266,2025-05-27,Quality Issue,Refunded
+O01283,2025-06-03,Damaged,Refunded
+O01292,2025-06-08,Customer Changed Mind,Refunded
+O01302,2025-06-11,Damaged,Refunded
+O01305,2025-06-13,Damaged,Refunded
+O01332,2025-06-24,Customer Changed Mind,Refunded
+O01339,2025-06-27,Damaged,Refunded
+O01351,2025-06-30,Damaged,Refunded
+O01366,2025-07-05,Quality Issue,Refunded
+O01371,2025-07-08,Quality Issue,Refunded
+O01372,2025-07-08,Damaged,Refunded
+O01374,2025-07-09,Wrong Item,Refunded
+O01377,2025-07-10,Damaged,Refunded
+O01388,2025-07-16,Wrong Item,Replacement
+O01389,2025-07-16,Damaged,Replacement
+O01393,2025-07-18,Quality Issue,Refunded
+O01395,2025-07-19,Wrong Item,Refunded
+O01407,2025-07-23,Customer Changed Mind,Refunded
+O01449,2025-08-09,Damaged,Replacement
+O01473,2025-08-22,Customer Changed Mind,Refunded
+O01477,2025-08-24,Customer Changed Mind,Refunded
+O01486,2025-08-27,Wrong Item,Refunded
+O01496,2025-09-02,Quality Issue,Replacement
+O01517,2025-09-11,Wrong Item,Refunded
+O01523,2025-09-13,Quality Issue,Refunded
+O01561,2025-09-28,Customer Changed Mind,Refunded
+O01569,2025-10-01,Quality Issue,Refunded
+O01584,2025-10-05,Quality Issue,Refunded
+O01586,2025-10-06,Customer Changed Mind,Refunded
+O01608,2025-10-17,Wrong Item,Replacement
+O01612,2025-10-18,Damaged,Refunded
+O01618,2025-10-22,Quality Issue,Refunded
+O01679,2025-11-14,Quality Issue,Replacement
+O01691,2025-11-17,Damaged,Refunded
+O01696,2025-11-19,Quality Issue,Refunded
+O01703,2025-11-23,Damaged,Refunded
+O01743,2025-12-09,Wrong Item,Replacement
+O01749,2025-12-12,Customer Changed Mind,Refunded
+O01750,2025-12-13,Quality Issue,Refunded
+O01755,2025-12-14,Quality Issue,Refunded
+O01784,2025-12-25,Quality Issue,Refunded

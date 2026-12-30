@@ -1,0 +1,31 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P1001,Headphones,Electronics,986,603
+P1002,Smart Watch,Electronics,6635,4893
+P1003,Keyboard,Electronics,959,487
+P1004,Mouse,Electronics,6003,4638
+P1005,Speaker,Electronics,6319,4523
+P1006,Monitor,Electronics,6529,3384
+P1007,Mixer,Home & Kitchen,7177,4243
+P1008,Air Fryer,Home & Kitchen,3965,3005
+P1009,Cookware Set,Home & Kitchen,6697,4867
+P1010,Vacuum Cleaner,Home & Kitchen,5561,3409
+P1011,Water Bottle,Home & Kitchen,3966,2563
+P1012,Desk Lamp,Home & Kitchen,2124,1060
+P1013,Backpack,Fashion,7330,4907
+P1014,Sneakers,Fashion,7077,5006
+P1015,T-Shirt,Fashion,6029,4649
+P1016,Jeans,Fashion,3174,2373
+P1017,Handbag,Fashion,5842,3145
+P1018,Jacket,Fashion,6671,4136
+P1019,Notebook Pack,Books & Stationery,4356,2292
+P1020,Desk Organizer,Books & Stationery,611,418
+P1021,Pen Set,Books & Stationery,7860,6054
+P1022,Study Lamp,Books & Stationery,6394,3694
+P1023,Planner,Books & Stationery,7720,4793
+P1024,Reference Book,Books & Stationery,3306,1774
+P1025,Yoga Mat,Sports,4069,2533
+P1026,Badminton Racket,Sports,1321,724
+P1027,Football,Sports,4907,2998
+P1028,Dumbbell Set,Sports,5775,4214
+P1029,Cycling Helmet,Sports,5445,3123
+P1030,Skipping Rope,Sports,6027,4397
